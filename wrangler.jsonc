@@ -1,0 +1,27 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "cbc-ebird-worker",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-12-01",
+	"observability": {
+		"enabled": true,
+	},
+	"upload_source_maps": true,
+	"kv_namespaces": [
+		{
+			"binding": "EBIRD_CACHE",
+			"id": "<your-kv-namespace-id>",
+		},
+	],
+	"vars": {
+		"CIRCLE_LATITUDE": "",
+		"CIRCLE_LONGITUDE": "",
+		"CIRCLE_RADIUS_MILES": "7.5",
+		"BACK_DAYS": "7",
+		"TIME_ZONE": "",
+		"ALLOWED_ORIGINS": "",
+	},
+	"secrets": {
+		"required": ["EBIRD_API_KEY"],
+	},
+}
