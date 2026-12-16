@@ -1,0 +1,19 @@
+{
+	"name": "cbc-ebird-worker",
+	"version": "0.0.0",
+	"private": true,
+	"license": "SEE LICENSE IN LICENSE.md",
+	"scripts": {
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev",
+		"test": "vitest",
+		"typecheck": "tsc --noEmit && tsc --noEmit -p test",
+		"cf-typegen": "wrangler types --strict-vars=false"
+	},
+	"devDependencies": {
+		"@cloudflare/vitest-plugin": "^1.10.2",
+		"typescript": "^5.9.3",
+		"vitest": "~5.0.5",
+		"wrangler": "^4.170.0"
+	}
+}
